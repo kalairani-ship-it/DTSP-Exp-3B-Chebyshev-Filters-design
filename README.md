@@ -539,3 +539,4 @@ xgrid();
 <img width="1421" height="881" alt="Screenshot 2026-12-08 192635" src="https://github.com/user-attachments/assets/47e9c56e-9323-4972-8259-b7d9264ba576" />
 
 ## RESULT: 
+Thus the chebyshev filter was designed using scilab.
