@@ -10,7 +10,6 @@ PC installed with SCILAB.
 ## PROGRAM (LPF): 
 
 
-
 ## PROGRAM (HPF): 
 
 
